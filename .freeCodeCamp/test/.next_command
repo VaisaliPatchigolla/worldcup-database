@@ -134,3 +134,8 @@ psql --username=freecodecamp --dbname=worldcup -c "SELECT COUNT(*) FROM teams; S
 psql --username=freecodecamp --dbname=worldcup -c "SELECT name FROM teams ORDER BY name;"
 psql --username=freecodecamp --dbname=worldcup -c "SELECT COUNT(*) FROM games;"
 ./queries.sh
+ls --color=auto
+git init
+git add worldcup.sql insert_data.sh queries.sh
+git add expected_output.txt games.csv insert_data.sh queries.sh
+git add .
